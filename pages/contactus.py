@@ -4,8 +4,8 @@ class contactus:
 
     #ContactUs
         self.ContactUs = page.locator('(//a[@href="https://www.tranktechnologies.com/contact-us"])[1]')
-
-    #Details
+    
+    #Contact Details
         self.Name = page.locator('(//input[@name="name"])[2]')
         self.Email = page.locator('(//input[@name="email"])[2]')
         self.SendOtp = page.locator('(//button[text()="Send OTP"])[2]')
