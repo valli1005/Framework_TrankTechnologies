@@ -9,11 +9,12 @@ class portfolio:
         self.Home360 = page.locator('//a[@href="https://home360stores.com/"]')
         self.ClubMeetings = page.locator('(//a[text()="View More"])[5]')
         self.CordsCable = page.locator('//a[@href="https://cordscable.tranktechnologies.com/"]')
-        
+        self.PortfolioProject_options = [self.ICSHomework, self.WingsPharma, self.ArenaAnimation, self.Home360, self.CordsCable]
+    
     def portfolioourprojectsclick(self):
         self.Portfolio.click()
         self.page.wait_for_load_state(state="load")
-        self.PortfolioProject_options = [self.ICSHomework, self.WingsPharma, self.ArenaAnimation, self.Home360, self.CordsCable]
+        self.ClubMeetings.click()
         for portfolio_ourproject_link in self.PortfolioProject_options:
             with self.page.context.expect_page() as new_page_info:
                 portfolio_ourproject_link.click()
